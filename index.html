@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carioca Ice Cream - Central de Atendimento</title>
+  
+  <!-- Fonte Inter do Google Fonts (Moderna) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* Configurações Globais */
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: #fffdf2; /* Fundo muito suave, quase branco */
+      color: #333;
+      text-align: center;
+      padding: 1rem;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh; /* Centraliza verticalmente na tela */
+    }
+
+    /* Container Principal (Cartão) */
+    .container {
+      width: 100%;
+      max-width: 440px; /* Levemente mais estreito */
+      background: #ffffff;
+      border-radius: 28px; /* Cantos bem arredondados */
+      box-shadow: 0 10px 30px rgba(255, 193, 7, 0.12); /* Sombra difusa e suave */
+      padding: 2.5rem 1.5rem;
+      border: none; /* Removida a borda amarela antiga */
+      box-sizing: border-box;
+    }
+
+    /* Estilo da Logo */
+    .logo {
+      width: 140px; /* Um pouquinho maior */
+      height: auto;
+      margin: 0 auto 1.5rem auto;
+      display: block;
+      /* Opcional: filtro para dar um leve destaque */
+      /* filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1)); */
+    }
+
+    /* Títulos e Parágrafos */
+    h1 {
+      color: #d48806; /* Amarelo dourado mais escuro */
+      font-weight: 700;
+      margin-bottom: 0.2rem;
+      font-size: 1.9rem;
+      letter-spacing: -0.5px; /* Ajuste moderno */
+    }
+
+    p {
+      margin: 0.4rem 0;
+      color: #5f5f5f; /* Cinza um pouco mais leve */
+      font-weight: 400;
+      font-size: 0.95rem;
+    }
+
+    /* Estilo dos Botões do Hub */
+    a.button {
+      display: flex; /* Flexbox para alinhar ícone e texto */
+      align-items: center;
+      justify-content: flex-start; /* Alinha tudo à esquerda */
+      background: #ffc107; /* Amarelo principal */
+      color: #111; /* Texto mais escuro para maior contraste */
+      font-weight: 600;
+      text-decoration: none;
+      padding: 1.1rem 1.5rem; /* Mais espaçoso */
+      border-radius: 16px; /* Cantos modernos e arredondados */
+      margin: 0.9rem 0;
+      box-shadow: 0 4px 6px rgba(255, 193, 7, 0.15); /* Sombra leve */
+      transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1); /* Transição suave e orgânica */
+      border: 1px solid transparent; /* Para evitar saltos no hover */
+    }
+
+    /* Pequeno espaçamento no ícone (emoji) */
+    a.button span.icon {
+      font-size: 1.3rem;
+      margin-right: 1.1rem;
+      display: flex;
+      align-items: center;
+    }
+
+    /* Efeito de Hover (Interação Moderno) */
+    a.button:hover {
+      background: #ffb300; /* Escurece suavemente */
+      transform: translateY(-4px) scale(1.01); /* Levanta e cresce levemente */
+      box-shadow: 0 8px 20px rgba(255, 193, 7, 0.3); /* Sombra mais forte */
+      border-color: #f1b300;
+    }
+
+    /* Bloco do Wi-Fi */
+    .wifi {
+      background: #fffbef; /* Fundo levemente diferente */
+      border: 2px solid #ffe58f; /* Borda amarela suave */
+      padding: 1.2rem;
+      border-radius: 16px;
+      margin-top: 2rem;
+      text-align: center;
+    }
+
+    .wifi p {
+      margin: 0.3rem 0;
+      color: #444;
+    }
+
+    .wifi p strong.wtitle {
+      color: #d48806;
+      font-size: 1.1rem;
+      font-weight: 600;
+    }
+
+    /* Informações do Rodapé */
+    .info {
+      margin-top: 1.8rem;
+      font-size: 0.8rem;
+      color: #888;
+      font-weight: 400;
+    }
+
+    /* Pequeno ajuste para telas mobile extremas */
+    @media (max-width: 360px) {
+      .container {
+        padding: 1.8rem 1rem;
+      }
+      a.button {
+        padding: 0.9rem 1rem;
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="logo.png" alt="Logo da Carioca Ice Cream" class="logo" />
+    <h1>Carioca Ice Cream</h1>
+    <p>Sorveteria & Açaiteria</p>
+    <p><strong>Rua Paulo Pires, nº 90, Loja E</strong></p>
+    <p><strong>Aberto todos os dias:</strong> 13h às 21h</p>
+
+    <!-- Botões Atualizados com Estrutura Modernizada -->
+    <a href="https://convitecesareelen.my.canva.site/cariocaicecream" class="button" target="_blank">
+      <span class="icon">🍨</span> Ver Cardápio
+    </a>
+    <a href="https://www.instagram.com/cariocaicecream?igsh=MXRvYml0YTJ0czlxMg==" class="button" target="_blank">
+      <span class="icon">📸</span> Instagram
+    </a>
+    <a href="https://wa.me/5521977138992" class="button" target="_blank">
+      <span class="icon">💬</span> Fale no WhatsApp
+    </a>
+    <a href="https://g.page/r/CbCnsZL-B3xkEBM/review" class="button" target="_blank">
+      <span class="icon">⭐</span> Avalie no Google
+    </a>
+    <a href="https://www.google.com/maps/search/?api=1&query=Rua+Paulo+Pires,+90,+Loja+E" class="button" target="_blank">
+      <span class="icon">📍</span> Como Chegar
+    </a>
+
+    <!-- Bloco Wi-Fi Melhorado -->
+    <div class="wifi">
+      <p><strong class="wtitle">📶 Wi-Fi Gratuito</strong></p>
+      <p>Rede: Carioca Ice Cream Cliente 2.4</p>
+      <p>Senha: <strong>sorvete 2025</strong></p>
+    </div>
+
+    <!-- Rodapé -->
+    <div class="info">
+      <p>© 2025 Carioca Ice Cream</p>
+    </div>
+  </div>
+</body>
+</html>
